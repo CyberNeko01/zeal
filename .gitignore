@@ -1,0 +1,14 @@
+.vs/
+.idea/
+DerivedDataCache/
+Intermediate/
+Saved/
+Unreal/Binaries/
+Unreal/*/Binaries/
+*.sln
+*.VC.db
+*.blend[0-9]*
+*.autosave
+.env
+.env.*
+Thumbs.db
